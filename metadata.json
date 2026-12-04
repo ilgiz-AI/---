@@ -1,0 +1,6 @@
+{
+  "name": "ОРДО — Премиум барбершоп в Бишкеке",
+  "description": "Мужской клуб и барбершоп премиум-класса в Золотом квадрате Бишкека: классические стрижки, королевское бритьё и уход за бородой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
